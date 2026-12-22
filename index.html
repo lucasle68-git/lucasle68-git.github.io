@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lucas Le · Data Analyst</title>
+<meta name="description" content="Lucas Le, data analyst with consulting experience and an MSc in Business Analytics (Distinction) from the University of Glasgow. SQL, Power BI, Python and Tableau projects.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lucas Le · Data Analyst">
+<meta property="og:description" content="Helping clients reach their goals with data solutions. Projects in SQL, Power BI, Python and Tableau.">
+<meta property="og:url" content="https://lucasle68-git.github.io/">
+<meta property="og:image" content="https://lucasle68-git.github.io/og-image.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14233B;--ink2:#4A5870;--line:#D9E0EA;--bg:#F4F6FA;--card:#fff;--blue:#1F5FBF;--navy:#12264A;--sky:#A9C6F2}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 "Schibsted Grotesk","Segoe UI",system-ui,sans-serif}
+a{color:var(--blue);text-underline-offset:3px}
+a:focus-visible,button:focus-visible{outline:3px solid #6FA3F0;outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav a{color:var(--ink);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--blue)}
+nav .me{font-weight:700;font-size:17px}
+nav div div{display:flex;gap:26px}
+.hero{background:var(--navy);color:#fff;padding:60px 0}
+.hero .wrap{display:grid;grid-template-columns:1fr 380px;gap:56px;align-items:center}
+.hero .who{font-size:18px;color:var(--sky);margin-bottom:14px}
+h1{font-size:clamp(36px,5.2vw,60px);line-height:1.08;letter-spacing:-.025em;font-weight:700;text-wrap:balance}
+.hero .lead{font-size:19px;color:#D5E0F2;max-width:56ch;margin:22px 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;font-weight:600;font-size:16px;text-decoration:none;border:1px solid #6C86B5;color:#fff}
+.btn:hover{background:#1D3767}
+.btn.p{background:#fff;color:var(--navy);border-color:#fff}
+.btn.p:hover{background:var(--sky);border-color:var(--sky)}
+.face{position:relative;aspect-ratio:4/5;border-radius:16px;overflow:hidden;background:#1D3767;display:grid;place-items:center;font-size:84px;font-weight:700;color:var(--sky)}
+.face img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 20%}
+.facts{background:#fff;border-bottom:1px solid var(--line)}
+.facts dl{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;padding:28px 0}
+.facts dt{font-weight:700;font-size:21px;line-height:1.25;margin-bottom:4px}
+.facts dd{font-size:15px;line-height:1.5;color:var(--ink2)}
+section{padding:88px 0 0}
+h2{font-size:clamp(28px,3.6vw,40px);line-height:1.15;letter-spacing:-.02em;margin-bottom:22px;text-wrap:balance}
+h3{font-size:25px;line-height:1.25;letter-spacing:-.01em;margin-bottom:10px}
+h4{font-size:19px;line-height:1.3}
+.plan{display:grid;grid-template-columns:1fr 1fr;gap:36px 56px}
+.plan h3{font-size:21px;margin-bottom:8px}
+.plan p{color:#2B3A53}
+.sub{color:var(--ink2);max-width:66ch;margin-bottom:24px}
+.ways{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-bottom:60px}
+.ways>div{background:var(--navy);color:#fff;border-radius:16px;padding:34px 36px}
+.ways p{color:#D5E0F2}
+.an{margin-bottom:22px}
+.kit{list-style:none;display:grid;grid-template-columns:repeat(8,1fr);gap:40px 16px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:44px 28px}
+.kit li{text-align:center;font-size:15px;font-weight:500}
+.kit img{display:block;height:46px;width:58px;object-fit:contain;margin:0 auto 14px}
+.fun{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:28px 22px}
+.fun img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:16px;margin-bottom:16px}
+.fun h3{font-size:20px;margin-bottom:4px}
+.fun p{color:var(--ink2)}
+.steps{list-style:none;counter-reset:s;display:grid;grid-template-columns:repeat(3,1fr);gap:32px 40px}
+.steps li{counter-increment:s;border-top:3px solid var(--blue);padding-top:16px}
+.steps h4::before{content:counter(s) ". ";color:var(--blue)}
+.steps p{margin-top:6px;font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{font:500 15px "Schibsted Grotesk","Segoe UI",sans-serif;padding:8px 15px;border-radius:8px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.chip:hover{border-color:var(--blue)}
+.chip[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.feat{display:grid;grid-template-columns:1fr 1fr;background:var(--card);border-radius:16px;overflow:hidden;border:1px solid var(--line);margin-bottom:22px}
+.shot{background:color-mix(in srgb,var(--c) 14%,#fff);display:flex;align-items:center;padding:28px}
+.shot img{width:100%;display:block;border-radius:6px;box-shadow:0 6px 24px rgba(18,38,74,.18)}
+.body{padding:34px 36px}
+.tag{font-size:15px;color:var(--c);font-weight:600;margin-bottom:6px}
+.feat h4{font-size:25px;margin-bottom:10px}
+.res{margin-top:12px;font-weight:600}
+.tools{margin-top:12px;font-size:15px;color:var(--ink2)}
+.links{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin-top:20px;font-size:16px}
+.links .go{background:var(--c);color:#fff;text-decoration:none;font-weight:600;padding:9px 16px;border-radius:8px}
+.links .go:hover{filter:brightness(.88)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px 30px;display:flex;flex-direction:column}
+.card h4{font-size:21px;margin-bottom:8px}
+.card .links{margin-top:auto;padding-top:20px}
+[hidden]{display:none!important}
+.end{background:var(--navy);color:#fff;margin-top:100px;padding:64px 0}
+.end p{color:#D5E0F2;max-width:58ch;margin-bottom:24px}
+.end h2{margin-bottom:12px}
+@media (max-width:900px){
+ nav div div{display:none}
+ .hero{padding:48px 0}
+ .hero .wrap,.plan,.ways,.feat{grid-template-columns:minmax(0,1fr);gap:32px}
+ .feat{gap:0}
+ .face{width:min(280px,100%);order:-1}
+ .facts dl{grid-template-columns:1fr 1fr} .steps{grid-template-columns:1fr 1fr} .ways{gap:16px} .kit{grid-template-columns:repeat(4,1fr);padding:32px 14px}
+ section{padding-top:64px}
+}
+@media (max-width:620px){
+ body{font-size:16px}
+ .steps,.grid,.fun{grid-template-columns:minmax(0,1fr)}
+ .kit li{font-size:13.5px} .kit{gap:28px 8px} .kit img{height:38px;width:46px} .ways>div{padding:26px 22px}
+ .body,.card{padding:24px 22px} .shot{padding:18px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap"><a class="me" href="#top">Lucas Le</a><div><a href="#plan">Career plan</a><a href="#work">How I work</a><a href="#projects">Projects</a><a href="#toolkit">Toolkit</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <p class="who">Lucas Le, London</p>
+    <h1>Helping clients reach their goals with data solutions</h1>
+    <p class="lead">Junior data analyst with 1.5 years of experience as a CRM and marketing automation consultant. Recent MSc Business Analytics graduate from the University of Glasgow, with Distinction (18.9/22).</p>
+    <div class="btns"><a class="btn p" href="#projects">See my projects</a><a class="btn" href="Lucas_Le_CV.pdf">Download CV</a><a class="btn" href="https://www.linkedin.com/in/lucasle68/">LinkedIn</a><a class="btn" href="https://github.com/lucasle68-git">GitHub</a></div>
+  </div>
+  <div class="face"><span aria-hidden="true">LL</span><img src="images/profile.jpg" alt="Lucas Le in a graduation gown beside the University of Glasgow Main Gate sign" onerror="this.remove()"></div>
+</div></header>
+
+<div class="facts"><div class="wrap"><dl>
+  <div><dt>1 of 9 scholars</dt><dd>£15,000 Adam Smith Business School scholarship, 2025–2026 cohort</dd></div>
+  <div><dt>3+ systems live</dt><dd>Three client systems, plus Connecta’s own lead automation</dd></div>
+  <div><dt>Open to work</dt><dd>UK, Vietnam and remote</dd></div>
+  <div><dt>Roles I am seeking</dt><dd>Data analyst, BI analyst, junior data scientist. Retail, manufacturing or banking preferred</dd></div>
+</dl></div></div>
+
+<main class="wrap">
+<section id="plan">
+  <h2>Career plan</h2>
+  <div class="plan">
+    <div><h3>What I enjoy</h3><p>Using data to bring value to customers and help them make better decisions. For me, a dashboard, a tool or a pipeline is only halfway. The other half is communication, training and implementation, so that everything runs smoothly.</p></div>
+    <div><h3>Why I choose to work in data and AI</h3><p>It is challenging and always changing. To stay good at it, I have to keep learning and updating my skills.</p></div>
+    <div><h3>How I prepare for it</h3><p>I learn on the job, teach myself new tools, and completed a master’s in business analytics, although my bachelor’s degree was in economics.</p></div>
+    <div><h3>What comes next</h3><p>I am now looking for a full-time data role where I can learn from an experienced team and work on real business problems. Over the next few years, I want to grow from reporting and analysis into data science and AI, and help businesses put them to practical use.</p></div>
+  </div>
+</section>
+
+<section id="work">
+  <h2>How I work</h2>
+  <div class="ways">
+    <div><h3>Three solutions for every issue</h3><p>I do not bring a problem without options. I put forward three workable solutions, explain the trade-offs and say which one I would choose.</p></div>
+    <div><h3>Teamwork and discussion</h3><p>I enjoy working in a team and talking ideas through, because that is how we learn from each other. I am used to Agile working, with sprints, daily stand-ups and a Trello board.</p></div>
+  </div>
+  <h3 class="an">How I analyse things</h3>
+  <ol class="steps"><li><h4>Set the objective</h4><p>Agree what decision the work has to support.</p></li><li><h4>Assess the data</h4><p>Check what is there, what is missing and what it can answer.</p></li><li><h4>Collect what is needed</h4><p>Bring in only the data the objective requires.</p></li><li><h4>Clean with care</h4><p>Record every change, so the result is not distorted.</p></li><li><h4>Test and compare</h4><p>Try more than one method against a simple benchmark.</p></li><li><h4>Recommend and hand over</h4><p>End with an action the team can run by itself.</p></li></ol>
+</section>
+
+<section id="projects">
+    <h2>Proof of work</h2>
+    <p class="sub">Each project page tells the story in a few minutes. The code is there if you want the detail.</p>
+    <div class="chips" role="group" aria-label="Filter projects by skill"><button type="button" class="chip" data-f="all" aria-pressed="true">All</button><button type="button" class="chip" data-f="sql" aria-pressed="false">SQL</button><button type="button" class="chip" data-f="python" aria-pressed="false">Python</button><button type="button" class="chip" data-f="powerbi" aria-pressed="false">Power BI</button><button type="button" class="chip" data-f="tableau" aria-pressed="false">Tableau</button><button type="button" class="chip" data-f="excel" aria-pressed="false">Excel</button><button type="button" class="chip" data-f="ml" aria-pressed="false">Statistics and ML</button></div>
+    <article class="feat" data-tags="python ml" style="--c:#2F6FB3">
+  <a class="shot" href="https://lucasle68-git.github.io/engagement-analytics-pipeline/"><img src="images/engagement.jpg" alt="Streamlit app for the engagement project" loading="lazy"></a>
+  <div class="body"><p class="tag">Client project for AccessFintech. Highest mark in the cohort</p><h4>Employee Engagement Analytics</h4><p>The client’s survey held only department averages, so two of its four questions could not be answered. I showed what the data could support, demonstrated on synthetic data what better data would unlock, and designed the next survey around that gap.</p><p class="res">On that synthetic data, the risk model caught 78% of at-risk employees in a survey wave it had never seen.</p><p class="tools">Python, scikit-learn, SHAP, Streamlit</p><div class="links"><a class="go" href="https://lucasle68-git.github.io/engagement-analytics-pipeline/">Project page</a><a href="https://engagement-analytics-pipeline-dpmibzsxdcprnzvbaobd4e.streamlit.app/">Live app</a><a href="https://github.com/lucasle68-git/engagement-analytics-pipeline">Code on GitHub</a></div></div>
+</article><article class="feat" data-tags="sql powerbi python" style="--c:#1F4E8C">
+  <a class="shot" href="https://lucasle68-git.github.io/online-retail-bi/"><img src="images/online-retail.jpg" alt="Overview page of the Online Retail Power BI report" loading="lazy"></a>
+  <div class="body"><p class="tag">Independent project, end to end</p><h4>Online Retail BI</h4><p>I took 1.07 million real transactions from raw Excel files to a four-page Power BI report, through a SQL Server pipeline that logs a reason for every row it removes.</p><p class="res">16% of customers bring 54% of revenue, and 327 of the best have stopped buying. The report hands sales a ready-made call list.</p><p class="tools">SQL Server, T-SQL, Power BI, DAX</p><div class="links"><a class="go" href="https://lucasle68-git.github.io/online-retail-bi/">Project page</a><a href="https://github.com/lucasle68-git/online-retail-bi">Code on GitHub</a></div></div>
+</article><article class="feat" data-tags="tableau" style="--c:#0F7A5A">
+  <a class="shot" href="https://lucasle68-git.github.io/danone-sustainable-nutrition-bi/"><img src="images/nutrition.jpg" alt="Tableau executive summary map" loading="lazy"></a>
+  <div class="body"><p class="tag">Market study with Danone as the case. Highest mark in the cohort</p><h4>Sustainable Nutrition Market Insight</h4><p>Where should a nutrition company expand to do the most good and still make money? I joined World Bank and FAO data for 35 countries and built a six-page Tableau story.</p><p class="res">Six markets recommended for the first wave, with a plan for each group of countries.</p><p class="tools">Tableau, data modelling, KPI design</p><div class="links"><a class="go" href="https://lucasle68-git.github.io/danone-sustainable-nutrition-bi/">Project page</a><a href="https://public.tableau.com/app/profile/lucas.le1261/viz/SustainableNutritionMarketIntelligenceDanoneCaseStudy/1_ExecutiveSummary">Dashboard</a><a href="https://github.com/lucasle68-git/danone-sustainable-nutrition-bi">Code on GitHub</a></div></div>
+</article>
+    <div class="grid"><article class="card" data-tags="sql" style="--c:#3A56C5"><p class="tag">Database design</p><h4>E-commerce Database Design</h4><p>An 18-table MySQL database for a retailer with three sales channels, designed from five departments’ needs, with card and cost data hidden from people who should not see it.</p><p class="res">Nine business questions answered in SQL, and every script tested automatically.</p><p class="tools">MySQL, data modelling, access control</p><div class="links"><a class="go" href="https://lucasle68-git.github.io/ecommerce-database-design/">Project page</a><a href="https://github.com/lucasle68-git/ecommerce-database-design">Code on GitHub</a></div></article><article class="card" data-tags="excel python" style="--c:#C2410C"><p class="tag">Team lead, six people</p><h4>Football Squad Optimization</h4><p>Which 23 players should a club sign with €100M? We priced 18,278 players with regression, then used linear programming to build the squad.</p><p class="res">Three squads compared. We recommended the balanced one, not the highest score.</p><p class="tools">Excel Solver, regression, Python</p><div class="links"><a class="go" href="https://lucasle68-git.github.io/football-squad-optimization/">Project page</a><a href="https://github.com/lucasle68-git/football-squad-optimization">Code on GitHub</a></div></article><article class="card" data-tags="python ml" style="--c:#0879A8"><p class="tag">Forecasting</p><h4>OLS vs Black-Scholes</h4><p>Does financial theory beat a simple regression? A rolling test on 12 option series, one day ahead at a time.</p><p class="res">Theory had the lower error on 11 of 12 series. A simpler benchmark then beat both.</p><p class="tools">Python, SciPy, statsmodels</p><div class="links"><a class="go" href="https://lucasle68-git.github.io/OLS-vs-NLS-rolling-forecast/">Project page</a><a href="https://github.com/lucasle68-git/OLS-vs-NLS-rolling-forecast">Code on GitHub</a></div></article><article class="card" data-tags="python ml" style="--c:#0879A8"><p class="tag">Statistics</p><h4>Maximum Likelihood from Scratch</h4><p>Probit and logistic regression written by hand, with my own solver, to understand what the standard packages do.</p><p class="res">Matches the standard Python package to eight decimal places.</p><p class="tools">Python, NumPy</p><div class="links"><a class="go" href="https://lucasle68-git.github.io/OLS-vs-NLS-rolling-forecast/#mle">Project page</a><a href="https://github.com/lucasle68-git/MLE-from-scratch">Code on GitHub</a></div></article></div>
+</section>
+
+<section id="toolkit">
+  <h2>Toolkit</h2>
+  <ul class="kit"><li><img src="images/logos/power-bi.svg" alt="" loading="lazy"><span>Power BI</span></li><li><img src="images/logos/excel.svg" alt="" loading="lazy"><span>Excel</span></li><li><img src="images/logos/tableau.svg" alt="" loading="lazy"><span>Tableau</span></li><li><img src="images/logos/looker-studio.svg" alt="" loading="lazy"><span>Looker Studio</span></li><li><img src="images/logos/sql-server.svg" alt="" loading="lazy"><span>SQL Server</span></li><li><img src="images/logos/mysql.svg" alt="" loading="lazy"><span>MySQL</span></li><li><img src="images/logos/bigquery.svg" alt="" loading="lazy"><span>BigQuery</span></li><li><img src="images/logos/python.svg" alt="" loading="lazy"><span>Python</span></li><li><img src="images/logos/pandas.svg" alt="" loading="lazy"><span>pandas</span></li><li><img src="images/logos/scikit-learn.svg" alt="" loading="lazy"><span>scikit-learn</span></li><li><img src="images/logos/r.svg" alt="" loading="lazy"><span>R</span></li><li><img src="images/logos/matlab.svg" alt="" loading="lazy"><span>MATLAB</span></li><li><img src="images/logos/odoo.svg" alt="" loading="lazy"><span>Odoo</span></li><li><img src="images/logos/google-analytics.svg" alt="" loading="lazy"><span>Google Analytics</span></li><li><img src="images/logos/github.svg" alt="" loading="lazy"><span>GitHub</span></li><li><img src="images/logos/trello.svg" alt="" loading="lazy"><span>Trello</span></li></ul>
+</section>
+
+<section id="interests">
+  <h2>Outside work</h2>
+  <ul class="fun">
+    <li><img src="images/football.jpg" alt="Three friends in football shirts on a city street at dusk" loading="lazy"><h3>Football</h3><p>I watch English football every weekend. Cristiano Ronaldo is my role model.</p></li>
+    <li><img src="images/photography.jpg" alt="A college building in Cambridge seen from across the river, in autumn light" loading="lazy"><h3>Photography</h3><p>I take my Fujifilm X-T30 wherever I travel. I took this one in Cambridge.</p></li>
+    <li><img src="images/hiking.jpg" alt="Stepping across rocks in a stream under an old stone bridge" loading="lazy"><h3>Hiking</h3><p>My favourite trails are in the mountains of North Vietnam and in Scotland.</p></li>
+  </ul>
+</section>
+</main>
+
+<footer class="end" id="contact"><div class="wrap">
+  <h2>Have a problem your data could help with?</h2>
+  <p>I am looking for data analyst, BI analyst and junior data scientist roles. Email is the quickest way to reach me.</p>
+  <div class="btns"><a class="btn p" href="mailto:luong.ldd.work@gmail.com">luong.ldd.work@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/lucasle68/">LinkedIn</a><a class="btn" href="Lucas_Le_CV.pdf">Download CV</a></div>
+</div></footer>
+<script>
+const chips=document.querySelectorAll('.chip');
+chips.forEach(c=>c.onclick=()=>{
+  chips.forEach(x=>x.setAttribute('aria-pressed',x===c));
+  document.querySelectorAll('[data-tags]').forEach(e=>e.hidden=c.dataset.f!=='all'&&!e.dataset.tags.split(' ').includes(c.dataset.f));
+});
+</script>
+</body>
+</html>
